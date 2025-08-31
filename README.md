@@ -73,7 +73,7 @@ UI ← State ← BLoC ← Stream ← Repository ← DataSource ← Storage
 
 1. **Cloner le repository**
    ```bash
-   git clone https://github.com/username/flutter-todo-bloc.git
+   git clone https://github.com/Pessidjo-Germann/flutter-todo-bloc.git
    cd flutter-todo-bloc
    ```
 
